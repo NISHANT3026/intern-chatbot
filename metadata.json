@@ -1,0 +1,6 @@
+{
+  "name": "Intern Chatbot",
+  "description": "A clean, simple AI chatbot built as an internship project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
