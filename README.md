@@ -1,3 +1,5 @@
+[Try the browser demo](https://nishant3026.github.io/intern-chatbot/) · The demo uses scripted replies. To use Gemini, run the server with your own environment configuration.
+
 # Intern Chatbot
 
 This project is an internship demonstration of a full-stack, AI-powered conversational application using React and the Google Gemini API. It showcases clean architecture, modern UI design, and stateless LLM interaction patterns.
